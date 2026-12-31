@@ -5,25 +5,25 @@ class Jas < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/jasonli0226/jas-agent/releases/download/v1.9.0/jas_1.9.0_darwin_arm64.tar.gz"
-      sha256 "a9b5ed5d18bde5d1e23c335185ab9877d7304f984ac52537e26eaddf97049a11"
+      url "https://github.com/jasonli0226/jas-agent/releases/download/v1.10.0/jas_1.10.0_darwin_arm64.tar.gz"
+      sha256 "e76ab7bc7ffa46405f87a71e4bd0df9a60565f99088826ac752ddd0f968a93cc"
     end
 
     on_intel do
-      url "https://github.com/jasonli0226/jas-agent/releases/download/v1.9.0/jas_1.9.0_darwin_amd64.tar.gz"
-      sha256 "bdd172d087f862a88889b5c494b322f49a912b7051f12533e59eff4df2e70315"
+      url "https://github.com/jasonli0226/jas-agent/releases/download/v1.10.0/jas_1.10.0_darwin_amd64.tar.gz"
+      sha256 "d76e11914521128ebbe88eba21bddf71eb3725910e9499a80c13f9a8464b8eb0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jasonli0226/jas-agent/releases/download/v1.9.0/jas_1.9.0_linux_arm64.tar.gz"
-      sha256 "819f9df5817de30ff5e73126475ec04f6f0b39baefba0b279bb373a88870f85a"
+      url "https://github.com/jasonli0226/jas-agent/releases/download/v1.10.0/jas_1.10.0_linux_arm64.tar.gz"
+      sha256 "196ff3e8c7ea3a62a57abd4ca75b2e9297896e31d6f773ff317eadc23c61968d"
     end
 
     on_intel do
-      url "https://github.com/jasonli0226/jas-agent/releases/download/v1.9.0/jas_1.9.0_linux_amd64.tar.gz"
-      sha256 "4132d670e5eaffffe9a276dd6536f3c052069c01f14da93c086508a446a36f74"
+      url "https://github.com/jasonli0226/jas-agent/releases/download/v1.10.0/jas_1.10.0_linux_amd64.tar.gz"
+      sha256 "207bf02f95223ea080d363f25bedbfe68507387558de14e6bdc2a91b75cf459b"
     end
   end
 
